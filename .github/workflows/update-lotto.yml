@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
     inputs:
       round_no:
-        description: "1256"
+        description: "특정 회차(선택)"
         required: false
-        default: ""
+        default: "1256"
 
 permissions:
   contents: write
