@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       round_no:
-        description: "특정 회차(선택)"
+        description: "1256"
         required: false
         default: ""
 
